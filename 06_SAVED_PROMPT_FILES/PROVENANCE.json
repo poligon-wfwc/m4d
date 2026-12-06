@@ -1,0 +1,73 @@
+{
+  "files": [
+    {
+      "id": "PFILE-001",
+      "description": "Исходный запуск M4D: аудит прототипа, каркас, M1, инварианты научных данных",
+      "package_date": "2026-09-30",
+      "path_relative_to_M4D": "reference/M4D_CODEX_HANDOFF_2026-09-30/00_START_HERE/CODEX_INITIAL_PROMPT.txt",
+      "sha256": "02133dbc65ed4bb6de9e54e582313cc8764eba378827e817117739e0c9050ce8",
+      "bytes": 787,
+      "is_confirmed_verbatim_cgh4_chat_submission": false,
+      "package_relative_path": "06_SAVED_PROMPT_FILES/PFILE-001__CODEX_INITIAL_PROMPT.txt"
+    },
+    {
+      "id": "PFILE-002",
+      "description": "Интеграция архивного реального GFS cgh5 в существующий интерфейс",
+      "package_date": "2026-10-01",
+      "path_relative_to_M4D": "reference/r5/M4D_cgh5_WEATHER_DECODED_R5_2026-10-01/CODEX_PROMPT_.txt",
+      "sha256": "db62aa8a85b12e6eddc1243062413e516c3ee94914c865e7362fd0a7d32d82fd",
+      "bytes": 2835,
+      "is_confirmed_verbatim_cgh4_chat_submission": false,
+      "package_relative_path": "06_SAVED_PROMPT_FILES/PFILE-002__CODEX_PROMPT_.txt"
+    },
+    {
+      "id": "PFILE-003",
+      "description": "R6: автоматическая загрузка/обработка данных и macOS-поставка",
+      "package_date": "2026-10-01",
+      "path_relative_to_M4D": "docs/r6/CODEX_PROMPT_.txt",
+      "sha256": "f63b3ad1218c9fafaa14d07e3503503ef00708472f23c26d83810f950b2b3ef9",
+      "bytes": 2438,
+      "is_confirmed_verbatim_cgh4_chat_submission": false,
+      "package_relative_path": "06_SAVED_PROMPT_FILES/PFILE-003__CODEX_PROMPT_.txt"
+    },
+    {
+      "id": "PFILE-004",
+      "description": "R6.2: прокрутка, OFP, Cirium NOTAM trial и защищённый ввод ключей",
+      "package_date": "2026-10-01",
+      "path_relative_to_M4D": "docs/r6.2/input/CODEX_PROMPT_.txt",
+      "sha256": "bca5c2af7fe950064b8e9e1fe09fc3c31690656d6fcea239346d066b0d278d61",
+      "bytes": 2131,
+      "is_confirmed_verbatim_cgh4_chat_submission": false,
+      "package_relative_path": "06_SAVED_PROMPT_FILES/PFILE-004__CODEX_PROMPT_.txt"
+    },
+    {
+      "id": "PFILE-005",
+      "description": "Исправление нативного выбора PDF в macOS-приложении",
+      "package_date": "2026-10-01",
+      "path_relative_to_M4D": "docs/ofp-import-fix/input/M4D_OFP_IMPORT_FIX_2026-10-01/CODEX_PROMPT_.txt",
+      "sha256": "1f27df210b330970f40a31ad3b47c2c1c053e3ee65c239a8a305bc03bf8a673b",
+      "bytes": 1056,
+      "is_confirmed_verbatim_cgh4_chat_submission": false,
+      "package_relative_path": "06_SAVED_PROMPT_FILES/PFILE-005__CODEX_PROMPT_.txt"
+    },
+    {
+      "id": "PFILE-006",
+      "description": "Дополнение по офлайн-слоям, AIRAC, GNSS, навигации и метеослоям",
+      "package_date": "2026-10-02",
+      "path_relative_to_M4D": "reference/offline-layers-v1/CODEX_PROMPT_.txt",
+      "sha256": "a86d25b0f7d3c8b96fefb06633ee54a36fbeb80182ed37305eedfbe21458517c",
+      "bytes": 4110,
+      "is_confirmed_verbatim_cgh4_chat_submission": false,
+      "package_relative_path": "06_SAVED_PROMPT_FILES/PFILE-006__CODEX_PROMPT_.txt"
+    },
+    {
+      "id": "MASTER-TZ",
+      "description": "Первоначальное ТЗ проекта, отдельный исходный файл",
+      "sha256": "0ea9027dbec66712d02d2581c03ce9bbc6c7f510971a0e3c8607193e4226ecc7",
+      "bytes": 51467,
+      "package_relative_path": "06_SAVED_PROMPT_FILES/M4D_CODEX_MASTER_TZ_v1.0_2026-09-30.md",
+      "is_confirmed_verbatim_cgh4_chat_submission": false
+    }
+  ],
+  "rule": "Точные копии сохранённых файлов; само наличие файла не доказывает его дословную отправку в чат."
+}

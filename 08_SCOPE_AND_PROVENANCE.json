@@ -1,0 +1,41 @@
+{
+  "type": "VERBATIM_DEVELOPMENT_SCOPE_SELECTION",
+  "created_date": "2026-12-04",
+  "source_thread": "WX-TURB",
+  "source_thread_id": "01a0f364-9e5e-7592-9865-2407a6043029",
+  "source_corpus_sha256": "edd036451ec51116c7039f18f0588b4785d895a135e79f189ab87249fb1f6d9e",
+  "period_cgh3": [
+    "2026-09-30T20:37:37.660+03:00",
+    "2026-11-01T13:41:51.286+03:00"
+  ],
+  "cgh4_confirmed_end_date": "2026-11-01",
+  "cutoff_message_id": "msg_0463a45e329dc9b8016ae71745a19487d1a84b212a7a5ed00e",
+  "cutoff_source_export_id": "MSG-03007",
+  "messages": 2898,
+  "roles": {
+    "cgh4": 731,
+    "assistant": 2167
+  },
+  "text_parts_preserved": true,
+  "text_redactions": 0,
+  "content_deduplication": false,
+  "excluded_by_topic_before_cutoff": 109,
+  "excluded_after_cutoff": 110,
+  "attachment_counts": {
+    "images": 277,
+    "named_files": 2,
+    "missing_original_paths": 157
+  },
+  "source_snapshot_scan": "Два доступных снимка основного чата прочитаны целиком при исходной выгрузке; затем выполнен предметный отбор.",
+  "not_included": [
+    "Presentation/PPTX production",
+    "Speeches and FATIGUE preparation",
+    "All correspondence after2026-11-01 cutoff",
+    "Today prompt export/editorial discussions",
+    "Unrelated ChatGPT partial conversation",
+    "Hidden reasoning/system/developer/tools/rawruntime logs",
+    "Application workspace and databases"
+  ],
+  "claim_limit": "Последнее историческое сообщение сообщает результаты878 тестов и проверки iPad. Этот архив сохраняет это сообщение, а не утверждает новую независимую приёмку/актуальную исправность/действительность подписи.",
+  "external_transmission_performed": false
+}

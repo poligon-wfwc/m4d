@@ -1,0 +1,18 @@
+Read `00_START_HERE/README_CODEX_START_HERE.md`, then the master specification in full.
+
+First:
+1. Audit the current prototype.
+2. Audit the cgh5 fixture/results/screenshots.
+3. Produce a concise architecture assessment: reusable pieces, prototype-only pieces, scientific logic to preserve, hard-coded assumptions, migration plan.
+4. Create the clean M4D repo skeleton.
+5. Implement M1 incrementally with tests.
+6. Preserve NOAA Ellrod as a RESEARCH_ONLY provider adapter and regression fixture.
+7. Do not proceed to M2 until M1 acceptance criteria pass.
+
+Non-negotiable:
+- M4D is separate from FAROS.
+- Never rename Ellrod TI1 to EDR.
+- Never fabricate weather.
+- UTC is canonical.
+- Estimated position must be labeled estimated.
+- Core must not depend on concrete providers.
